@@ -16,7 +16,7 @@ Docs: [Nova Payments](https://nova.civai.co/payments/docs)
 Configure the proxy with:
 
 ```env
-PAYSTACK_BASE_URL=https://api.nova.civai.co/api/payments/compat/paystack
+PAYSTACK_BASE_URL=https://nova-api.civai.co/api/payments/compat/paystack
 PAYSTACK_SECRET_KEY=your_nova_api_key
 ```
 
